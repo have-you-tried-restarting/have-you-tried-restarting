@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot">
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron">
   <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
 </p>
 
@@ -31,6 +32,24 @@ and acts out what Claude Code is doing. No dependencies.
 <p align="center">
   <a href="https://github.com/have-you-tried-restarting/claude-usage-pet/releases/latest"><img src="https://img.shields.io/github/v/release/have-you-tried-restarting/claude-usage-pet?style=for-the-badge&color=D97757&label=download" alt="Download"></a>
   <a href="https://github.com/have-you-tried-restarting/claude-usage-pet"><img src="https://img.shields.io/github/stars/have-you-tried-restarting/claude-usage-pet?style=for-the-badge&color=D97757" alt="Stars"></a>
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/have-you-tried-restarting/disk-manager-app"><img src="assets/disk-manager.gif" alt="Disk Manager" width="760"></a>
+</p>
+
+<h3 align="center"><a href="https://github.com/have-you-tried-restarting/disk-manager-app">Disk Manager</a></h3>
+
+<p align="center">
+Task Manager, if it actually told you things. See what fills your drives, what's running,<br>
+what's inside your PC and whether anything looks off. No admin, nothing leaves your PC.
+</p>
+
+<p align="center">
+  <a href="https://github.com/have-you-tried-restarting/disk-manager-app/releases/latest"><img src="https://img.shields.io/github/v/release/have-you-tried-restarting/disk-manager-app?style=for-the-badge&color=22C55E&label=download" alt="Download"></a>
+  <a href="https://github.com/have-you-tried-restarting/disk-manager-app"><img src="https://img.shields.io/github/stars/have-you-tried-restarting/disk-manager-app?style=for-the-badge&color=22C55E" alt="Stars"></a>
 </p>
 
 <p align="center">
