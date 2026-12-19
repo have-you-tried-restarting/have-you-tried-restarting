@@ -18,11 +18,11 @@
   <a href="https://github.com/have-you-tried-restarting/claude-usage-pet/blob/main/LICENSE"><img src="https://img.shields.io/github/license/have-you-tried-restarting/claude-usage-pet?style=flat-square&color=555" alt="MIT"></a>
 </p>
 
+<h3 align="center"><a href="https://github.com/have-you-tried-restarting/claude-usage-pet">Claude usage pet</a></h3>
+
 <p align="center">
   <a href="https://github.com/have-you-tried-restarting/claude-usage-pet"><img src="assets/showcase.gif" alt="Claude usage pet" width="760"></a>
 </p>
-
-<h3 align="center"><a href="https://github.com/have-you-tried-restarting/claude-usage-pet">Claude usage pet</a></h3>
 
 <p align="center">
 A pixel mascot on your Windows taskbar that shows your Claude plan usage<br>
@@ -36,11 +36,11 @@ and acts out what Claude Code is doing. No dependencies.
 
 <br>
 
+<h3 align="center"><a href="https://github.com/have-you-tried-restarting/disk-manager-app">Disk Manager</a></h3>
+
 <p align="center">
   <a href="https://github.com/have-you-tried-restarting/disk-manager-app"><img src="assets/disk-manager.gif" alt="Disk Manager" width="760"></a>
 </p>
-
-<h3 align="center"><a href="https://github.com/have-you-tried-restarting/disk-manager-app">Disk Manager</a></h3>
 
 <p align="center">
 Task Manager, if it actually told you things. See what fills your drives, what's running,<br>
@@ -53,7 +53,7 @@ what's inside your PC and whether anything looks off. No admin, nothing leaves y
 </p>
 
 <p align="center">
-Liked something here? A <a href="https://github.com/have-you-tried-restarting/claude-usage-pet">⭐ star</a> and a <a href="https://github.com/have-you-tried-restarting">follow</a> help others find it. Thank you!
+Liked something here? A ⭐ on <a href="https://github.com/have-you-tried-restarting/claude-usage-pet">Claude usage pet</a> or <a href="https://github.com/have-you-tried-restarting/disk-manager-app">Disk Manager</a> and a <a href="https://github.com/have-you-tried-restarting">follow</a> help others find them. Thank you!
 </p>
 
 <p align="center">
