@@ -1,6 +1,6 @@
 <h1 align="center">have you tried restarting?</h1>
 
-<p align="center">Your 5-hour limit has a personality now.</p>
+<p align="center">Small apps for problems you didn't know your PC had.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -13,9 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/have-you-tried-restarting?tab=followers"><img src="https://img.shields.io/github/followers/have-you-tried-restarting?style=flat-square&logo=github&color=555" alt="Followers"></a>
-  <a href="https://github.com/have-you-tried-restarting/claude-usage-pet/issues"><img src="https://img.shields.io/github/issues/have-you-tried-restarting/claude-usage-pet?style=flat-square&color=555" alt="Issues"></a>
-  <a href="https://github.com/have-you-tried-restarting/claude-usage-pet/commits"><img src="https://img.shields.io/github/last-commit/have-you-tried-restarting/claude-usage-pet?style=flat-square&color=555" alt="Last commit"></a>
-  <a href="https://github.com/have-you-tried-restarting/claude-usage-pet/blob/main/LICENSE"><img src="https://img.shields.io/github/license/have-you-tried-restarting/claude-usage-pet?style=flat-square&color=555" alt="MIT"></a>
+  <a href="https://github.com/have-you-tried-restarting?tab=repositories"><img src="https://img.shields.io/github/stars/have-you-tried-restarting?affiliations=OWNER&style=flat-square&logo=github&color=555&label=total%20stars" alt="Total stars"></a>
 </p>
 
 <h3 align="center"><a href="https://github.com/have-you-tried-restarting/claude-usage-pet">Claude usage pet</a></h3>
