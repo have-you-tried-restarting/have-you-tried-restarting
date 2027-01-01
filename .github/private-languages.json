@@ -1,0 +1,26 @@
+{
+  "C++": {
+    "color": "#f34b7d",
+    "commits": 102
+  },
+  "GDScript": {
+    "color": "#355570",
+    "commits": 129
+  },
+  "Lua": {
+    "color": "#000080",
+    "commits": 17
+  },
+  "Luau": {
+    "color": "#00A2FF",
+    "commits": 1
+  },
+  "Python": {
+    "color": "#3572A5",
+    "commits": 45
+  },
+  "TypeScript": {
+    "color": "#3178c6",
+    "commits": 6
+  }
+}

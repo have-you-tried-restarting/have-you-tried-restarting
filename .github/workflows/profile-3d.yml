@@ -13,10 +13,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+      # adds language totals for private repos; no token here can see those repos
+      - run: python3 .github/chart_proxy.py &
+      # pinned to the exact v0.9.3 commit, so a moved tag cannot change what runs
+      - uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39
         env:
-          # PROFILE_TOKEN (read:user) adds private contribution counts; falls back to public only
-          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_ENDPOINT: http://127.0.0.1:8765
           USERNAME: ${{ github.repository_owner }}
       - run: |
           git config user.name "github-actions"
