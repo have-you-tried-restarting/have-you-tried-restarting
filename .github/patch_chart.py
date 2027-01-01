@@ -1,0 +1,24 @@
+"""Makes the chart tool name every language, in two columns. It has no setting for either."""
+import sys
+
+# shortcut: names 15 languages at most, the two columns hold 16 rows with "other"
+EDITS = [
+    ("contributesLanguage.slice(0, 5)", "contributesLanguage.slice(0, 15)"),
+    ("const offset = (row - languages.length) / 2 + 0.5;",
+     "const perColumn = Math.ceil(languages.length / 2);\n"
+     "    const offset = (row - perColumn) / 2 + 0.5;\n"
+     "    const columnX = (d) => Math.floor(d.index / perColumn) * (height / row) * 4.8;"),
+    (".attr('x', 0)\n        .attr('y', (d) => (d.index + offset)",
+     ".attr('x', columnX)\n        .attr('y', (d) => (d.index % perColumn + offset)"),
+    (".attr('x', fontSize * 1.2)\n        .attr('y', (d) => (d.index + offset)",
+     ".attr('x', (d) => columnX(d) + fontSize * 1.2)\n        .attr('y', (d) => (d.index % perColumn + offset)"),
+]
+
+path = sys.argv[1]
+with open(path, encoding="utf-8", newline="") as file:
+    code = file.read()
+for old, new in EDITS:
+    assert code.count(old) == 1, f"the chart tool changed, cannot find: {old}"
+    code = code.replace(old, new)
+with open(path, "w", encoding="utf-8", newline="") as file:
+    file.write(code)
