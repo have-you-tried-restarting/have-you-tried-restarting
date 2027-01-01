@@ -16,7 +16,16 @@ jobs:
       # adds language totals for private repos; no token here can see those repos
       - run: python3 .github/chart_proxy.py &
       # pinned to the exact v0.9.3 commit, so a moved tag cannot change what runs
-      - uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39
+      - uses: actions/checkout@v4
+        with:
+          repository: yoshi389111/github-profile-3d-contrib
+          ref: 7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39
+          path: .chart-tool
+      # the tool names only 5 languages and has no setting for it; name 7
+      - run: |
+          sed -i 's/contributesLanguage\.slice(0, 5)/contributesLanguage.slice(0, 7)/' .chart-tool/dist/index.js
+          grep -q 'contributesLanguage\.slice(0, 7)' .chart-tool/dist/index.js
+      - uses: ./.chart-tool
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_ENDPOINT: http://127.0.0.1:8765
