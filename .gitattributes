@@ -1,2 +1,3 @@
 # Count Markdown as a language, so this repo is not "other" on the chart
-*.md linguist-detectable
+# GitHub skips READMEs as documentation unless told otherwise
+*.md linguist-detectable -linguist-documentation
