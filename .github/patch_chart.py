@@ -10,8 +10,8 @@ WEEKS = 14  # how many recent weeks the 3D grid shows; the numbers still cover t
 EDITS = [
     # bigger tiles, placed between the languages and the radar
     ("const dx = width / 64;", "const dx = 36;"),
-    ("const offsetX = dx * 7;", "const offsetX = 502;"),
-    ("const offsetY = height - (weekcount + 7) * dy;", "const offsetY = 225;"),
+    ("const offsetX = dx * 7;", "const offsetX = 582;"),
+    ("const offsetY = height - (weekcount + 7) * dy;", "const offsetY = 280;"),
     ("const week = Math.floor((toEpochDays(cal.date) - sundayOfFirstWeek) / 7);",
      f"const week = Math.floor((toEpochDays(cal.date) - sundayOfFirstWeek) / 7) - (weekcount - {WEEKS});\n"
      "        if (week < 0) {\n            return;\n        }"),
