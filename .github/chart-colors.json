@@ -2,6 +2,7 @@
   {
     "type": "normal",
     "fileName": "profile-github-light.svg",
+    "growingAnimation": true,
     "backgroundColor": "#ffffff",
     "foregroundColor": "#1f2328",
     "strongColor": "#116329",
