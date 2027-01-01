@@ -4,7 +4,10 @@ It has no setting for any of these.
 """
 import sys
 
-WEEKS = 14  # how many recent weeks the 3D grid shows; the numbers still cover the full year
+# the 3D grid starts here; the numbers still cover the full year
+START = "2026-10-09"
+# shortcut: only 16 weeks fit at this tile size, after that the oldest week drops off
+MAX_WEEKS = 16
 
 # shortcut: names 15 languages at most, the two columns hold 16 rows with "other"
 EDITS = [
@@ -13,7 +16,10 @@ EDITS = [
     ("const offsetX = dx * 7;", "const offsetX = 582;"),
     ("const offsetY = height - (weekcount + 7) * dy;", "const offsetY = 280;"),
     ("const week = Math.floor((toEpochDays(cal.date) - sundayOfFirstWeek) / 7);",
-     f"const week = Math.floor((toEpochDays(cal.date) - sundayOfFirstWeek) / 7) - (weekcount - {WEEKS});\n"
+     f"const start = new Date('{START}');\n"
+     "        if (cal.date < start) {\n            return;\n        }\n"
+     "        const weekOf = (date) => Math.floor((toEpochDays(date) - sundayOfFirstWeek) / 7);\n"
+     f"        const week = weekOf(cal.date) - Math.max(weekOf(start), weekcount - {MAX_WEEKS});\n"
      "        if (week < 0) {\n            return;\n        }"),
     ("createRadarContrib(svg, userInfo, radarX, 70,", "createRadarContrib(svg, userInfo, radarX + 80, 20,"),
     ("contributesLanguage.slice(0, 5)", "contributesLanguage.slice(0, 15)"),
