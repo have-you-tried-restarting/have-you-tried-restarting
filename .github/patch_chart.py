@@ -1,8 +1,21 @@
-"""Makes the chart tool name every language, in two columns. It has no setting for either."""
+"""Makes the chart tool name every language, in two columns, and zoom in on recent weeks.
+
+It has no setting for any of these.
+"""
 import sys
+
+WEEKS = 14  # how many recent weeks the 3D grid shows; the numbers still cover the full year
 
 # shortcut: names 15 languages at most, the two columns hold 16 rows with "other"
 EDITS = [
+    # bigger tiles, placed between the languages and the radar
+    ("const dx = width / 64;", "const dx = 36;"),
+    ("const offsetX = dx * 7;", "const offsetX = 502;"),
+    ("const offsetY = height - (weekcount + 7) * dy;", "const offsetY = 225;"),
+    ("const week = Math.floor((toEpochDays(cal.date) - sundayOfFirstWeek) / 7);",
+     f"const week = Math.floor((toEpochDays(cal.date) - sundayOfFirstWeek) / 7) - (weekcount - {WEEKS});\n"
+     "        if (week < 0) {\n            return;\n        }"),
+    ("createRadarContrib(svg, userInfo, radarX, 70,", "createRadarContrib(svg, userInfo, radarX + 80, 20,"),
     ("contributesLanguage.slice(0, 5)", "contributesLanguage.slice(0, 15)"),
     ("const offset = (row - languages.length) / 2 + 0.5;",
      "const perColumn = Math.ceil(languages.length / 2);\n"

@@ -25,6 +25,7 @@ jobs:
       - uses: ./.chart-tool
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SETTING_JSON: .github/chart-colors.json
           GITHUB_ENDPOINT: http://127.0.0.1:8765
           USERNAME: ${{ github.repository_owner }}
       - run: |

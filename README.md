@@ -74,7 +74,7 @@ Liked something here? A ⭐ on <a href="https://github.com/have-you-tried-restar
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
-    <img src="profile-3d-contrib/profile-green.svg" alt="3D contribution graph" width="760">
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-github-dark.svg">
+    <img src="profile-3d-contrib/profile-github-light.svg" alt="3D contribution graph" width="760">
   </picture>
 </p>

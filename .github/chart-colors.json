@@ -1,0 +1,23 @@
+[
+  {
+    "type": "normal",
+    "fileName": "profile-github-light.svg",
+    "backgroundColor": "#ffffff",
+    "foregroundColor": "#1f2328",
+    "strongColor": "#116329",
+    "weakColor": "gray",
+    "radarColor": "#2da44e",
+    "contribColors": ["#eff2f5", "#aceebb", "#4ac26b", "#2da44e", "#116329"]
+  },
+  {
+    "type": "normal",
+    "fileName": "profile-github-dark.svg",
+    "growingAnimation": true,
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#f0f6fc",
+    "strongColor": "#56d364",
+    "weakColor": "#aaaaaa",
+    "radarColor": "#2ea043",
+    "contribColors": ["#151b23", "#033a16", "#196c2e", "#2ea043", "#56d364"]
+  }
+]
